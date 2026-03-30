@@ -24,10 +24,12 @@ type Segment struct {
 	Width          int
 	// NewLine defines a newline segment to break the powerline in multi lines
 	NewLine bool
+	// Condensed removes additional spacing
+	Condensed bool
 }
 
 func (s Segment) ComputeWidth(condensed bool) int {
-	if condensed {
+	if condensed || s.Condensed {
 		return runewidth.StringWidth(s.Content) + runewidth.StringWidth(s.Separator)
 	}
 	return runewidth.StringWidth(s.Content) + runewidth.StringWidth(s.Separator) + 2

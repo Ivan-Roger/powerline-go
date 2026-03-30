@@ -84,38 +84,38 @@ var defaults = Config{
 			RepoConflicted: "\u273C",
 			RepoStashed:    "\u2691",
 
-			DotEnvIndicator:    "\u2235",
-			KubeIndicator:      "\u2388",
-			NixShellIndicator:  "\uF313",
-			NodeIndicator:      "\u2B22",
-			RvmIndicator:       "\uE92B",
-			VenvIndicator:      "\uE235",
+			DotEnvIndicator:   "\u2235",
+			KubeIndicator:     "\u2388",
+			NixShellIndicator: "\uF313",
+			NodeIndicator:     "\u2B22",
+			RvmIndicator:      "\uE92B",
+			VenvIndicator:     "\uE235",
 		},
 		"patched": {
 			Lock:                 "\uE0A2",
 			Network:              "\u260E ",
 			NetworkAlternate:     "\uE0A2",
-			Separator:            "\uE0B0",
-			SeparatorThin:        "\uE0B1",
-			SeparatorReverse:     "\uE0B2",
-			SeparatorReverseThin: "\uE0B3",
+			Separator:            "\uE0BC",
+			SeparatorThin:        "\uE0BD",
+			SeparatorReverse:     "\uE0BE",
+			SeparatorReverseThin: "\uE0BF",
 
 			RepoBranch:     "\uE0A0",
 			RepoDetached:   "\u2693",
 			RepoAhead:      "\u2B06",
 			RepoBehind:     "\u2B07",
-			RepoStaged:     "\u2714",
-			RepoNotStaged:  "\u270E",
-			RepoUntracked:  "+",
-			RepoConflicted: "\u273C",
-			RepoStashed:    "\u2691",
+			RepoStaged:     "\uEAB2",
+			RepoNotStaged:  "\uEABC",
+			RepoUntracked:  "\uEA60",
+			RepoConflicted: "\uEAF2",
+			RepoStashed:    "\uEBD2",
 
-			DotEnvIndicator:    "\u2235",
-			KubeIndicator:      "\u2388",
-			NixShellIndicator:  "\uF313",
-			NodeIndicator:      "\u2B22",
-			RvmIndicator:       "\uE92B",
-			VenvIndicator:      "\uE235",
+			DotEnvIndicator:   "\u2235",
+			KubeIndicator:     "\u2388",
+			NixShellIndicator: "\uF313",
+			NodeIndicator:     "\u2B22",
+			RvmIndicator:      "\uE92B",
+			VenvIndicator:     "\uE235",
 		},
 		"flat": {
 			RepoDetached:   "\u2693",
@@ -127,12 +127,12 @@ var defaults = Config{
 			RepoConflicted: "\u273C",
 			RepoStashed:    "\u2691",
 
-			DotEnvIndicator:    "\u2235",
-			KubeIndicator:      "\u2388",
-			NixShellIndicator:  "\uF313",
-			NodeIndicator:      "\u2B22",
-			RvmIndicator:       "\uE92B",
-			VenvIndicator:      "\uE235",
+			DotEnvIndicator:   "\u2235",
+			KubeIndicator:     "\u2388",
+			NixShellIndicator: "\uF313",
+			NodeIndicator:     "\u2B22",
+			RvmIndicator:      "\uE92B",
+			VenvIndicator:     "\uE235",
 		},
 	},
 	Shells: ShellMap{
@@ -173,14 +173,14 @@ var defaults = Config{
 
 			UsernameFg:     250,
 			UsernameBg:     240,
-			UsernameRootBg: 124,
+			UsernameRootBg: 88,
 
 			HostnameFg: 250,
 			HostnameBg: 238,
 
 			HomeSpecialDisplay: true,
 			HomeFg:             15,  // white
-			HomeBg:             31,  // blueish
+			HomeBg:             63,  // blueish
 			AliasFg:            15,  // white
 			AliasBg:            31,  // blueish
 			PathFg:             250, // light grey
@@ -215,17 +215,17 @@ var defaults = Config{
 			AWSBg: 172, // AWS orange
 
 			RepoCleanFg: 0,   // black
-			RepoCleanBg: 148, // a light green color
-			RepoDirtyFg: 15,  // white
-			RepoDirtyBg: 161, // pink/red
+			RepoCleanBg: 119, // a light green color
+			RepoDirtyFg: 238, // dark grey
+			RepoDirtyBg: 214, // orange
 
 			JobsFg: 39,
 			JobsBg: 238,
 
-			CmdPassedFg: 15,
-			CmdPassedBg: 236,
+			CmdPassedFg: 10,
+			CmdPassedBg: 0,
 			CmdFailedFg: 15,
-			CmdFailedBg: 161,
+			CmdFailedBg: 1,
 
 			SvnChangesFg: 22, // dark green
 			SvnChangesBg: 148,
@@ -252,7 +252,7 @@ var defaults = Config{
 			GoenvFg: 220, // approx. Secondary Yellow
 
 			VirtualEnvFg: 00,
-			VirtualEnvBg: 35, // a mid-tone green
+			VirtualEnvBg: 75, // a mid-tone blue
 
 			VirtualGoFg: 220, // approx. Secondary Yellow
 			VirtualGoBg: 38,  // approx. Gopher Blue

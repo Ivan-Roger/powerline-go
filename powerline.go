@@ -365,12 +365,12 @@ func (p *powerline) drawRow(rowNum int, buffer *bytes.Buffer) {
 		}
 		buffer.WriteString(p.fgColor(segment.Foreground))
 		buffer.WriteString(p.bgColor(segment.Background))
-		if !p.cfg.Condensed {
+		if !p.cfg.Condensed && !segment.Condensed {
 			buffer.WriteRune(' ')
 		}
 		buffer.WriteString(segment.Content)
 		numEastAsianRunes += p.numEastAsianRunes(&segment.Content)
-		if !p.cfg.Condensed {
+		if !p.cfg.Condensed && !segment.Condensed {
 			buffer.WriteRune(' ')
 		}
 		if !p.isRightPrompt() {

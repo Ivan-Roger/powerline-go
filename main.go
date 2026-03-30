@@ -112,6 +112,8 @@ var modules = map[string]func(*powerline) []pwl.Segment{
 	"vi-mode":             segmentViMode,
 	"wsl":                 segmentWSL,
 	"nix-shell":           segmentNixShell,
+	"prompt":              segmentPrompt,
+	"error":               segmentError,
 }
 
 func comments(lines ...string) string {
