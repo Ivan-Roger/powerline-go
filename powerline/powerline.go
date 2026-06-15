@@ -13,6 +13,8 @@ type Segment struct {
 	Foreground uint8
 	// Background is the color of the filling background (see https://misc.flogisoft.com/bash/tip_colors_and_formatting#background1)
 	Background uint8
+	// TransparentBackground allows the segment to not have a background
+	TransparentBackground bool
 	// Separator is the character to be used when generating multiple segments to override the default separator
 	Separator string
 	// SeparatorForeground is the character to be used when generating multiple segments to override the default foreground separator

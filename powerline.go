@@ -345,7 +345,11 @@ func (p *powerline) drawRow(rowNum int, buffer *bytes.Buffer) {
 				separatorBackground = p.reset
 			} else {
 				prevSegment := row[idx-1]
-				separatorBackground = p.bgColor(prevSegment.Background)
+				if prevSegment.TransparentBackground {
+					separatorBackground = p.reset
+				} else {
+					separatorBackground = p.bgColor(prevSegment.Background)
+				}
 			}
 			buffer.WriteString(separatorBackground)
 			buffer.WriteString(p.fgColor(segment.SeparatorForeground))
@@ -360,11 +364,17 @@ func (p *powerline) drawRow(rowNum int, buffer *bytes.Buffer) {
 				}
 			} else {
 				nextSegment := row[idx+1]
-				separatorBackground = p.bgColor(nextSegment.Background)
+				if nextSegment.TransparentBackground {
+					separatorBackground = p.reset
+				} else {
+					separatorBackground = p.bgColor(nextSegment.Background)
+				}
 			}
 		}
 		buffer.WriteString(p.fgColor(segment.Foreground))
-		buffer.WriteString(p.bgColor(segment.Background))
+		if !segment.TransparentBackground {
+			buffer.WriteString(p.bgColor(segment.Background))
+		}
 		if !p.cfg.Condensed && !segment.Condensed {
 			buffer.WriteRune(' ')
 		}
